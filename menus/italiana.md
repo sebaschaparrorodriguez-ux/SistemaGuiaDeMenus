@@ -17,3 +17,9 @@ La cocina italiana es famosa por sus sabores frescos y auténticos, basada en in
 - Siempre usar ingredientes frescos y de buena calidad.
 - No sobrecargar los platos con muchos sabores.
 - Acompañar con pan artesanal (ciabatta o focaccia).
+
+## Ingredientes Clave
+- Aceite de oliva extra virgen
+- Tomate San Marzano
+- Queso Parmigiano-Reggiano
+- Albahaca fresca
