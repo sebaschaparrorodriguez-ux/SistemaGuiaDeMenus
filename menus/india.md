@@ -17,3 +17,9 @@ La cocina india es rica en especias, colores intensos y aromas profundos. Es una
 ## Consejos
 - Tostar las especias antes de usarlas para liberar aroma.
 - Equilibrar el picante con yogurt o crema.
+
+## Ingredientes Clave
+- Mezcla de Garam Masala
+- Cúrcuma, Cardamomo y Comino
+- Jengibre y Ajo
+- Leche y Yogurt
