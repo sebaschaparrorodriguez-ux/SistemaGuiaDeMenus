@@ -8,3 +8,9 @@ La cocina colombiana es diversa y abundante, reflejando la riqueza cultural y ge
 - **Ajiaco Santafereño**
 - **Sancocho**
 - **Arepa con todo**
+
+## Bebidas Recomendadas
+- Agua de Panela
+- Jugo de Lulo
+- Chicha
+- Café Colombiano
