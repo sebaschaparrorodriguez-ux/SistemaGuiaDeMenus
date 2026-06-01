@@ -18,3 +18,9 @@ La cocina francesa es elegante, sofisticada y considerada una de las mejores del
 ## Consejos
 - Respetar las técnicas clásicas de cocción.
 - Usar mantequilla de calidad.
+
+## Ingredientes Clave
+- Mantequilla
+- Vino para cocinar
+- Quesos franceses
+- Hierbas Provenza
