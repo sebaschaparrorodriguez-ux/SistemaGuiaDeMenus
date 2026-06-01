@@ -23,3 +23,8 @@ La cocina argentina es famosa mundialmente por su excelente carne de res y su in
 - Vino Malbec
 - Chimichurri
 - Dulce de Leche
+
+## Variaciones Regionales
+- Buenos Aires: Asado y pastas
+- Norte: Empanadas y locro
+- Patagonia: Cordero patagónico
