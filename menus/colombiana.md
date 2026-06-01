@@ -24,3 +24,8 @@ La cocina colombiana es diversa y abundante, reflejando la riqueza cultural y ge
 - Plátano
 - Yuca
 - Arroz y frijoles
+
+## Variaciones Regionales
+- Antioquia: Bandeja Paisa
+- Costa: Pescado frito y coco
+- Boyacá: Cocido boyacense
