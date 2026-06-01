@@ -23,3 +23,8 @@ La cocina vegetariana se enfoca en ingredientes vegetales, ofreciendo opciones s
 - Quinoa
 - Tofu y tempeh
 - Vegetales de hoja verde
+
+## Variaciones Regionales
+- India: platos con especias
+- Mediterránea: ensaladas y aceitunas
+- Asiática: stir-fry de vegetales
