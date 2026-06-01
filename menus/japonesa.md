@@ -23,3 +23,8 @@ La cocina japonesa se caracteriza por su equilibrio, frescura extrema y presenta
 - Pescado fresco
 - Alga Nori
 - Salsa de Soja y Wasabi
+
+## Variaciones Regionales
+- Tokio: Sushi y comida rápida de calidad
+- Osaka: Takoyaki y Okonomiyaki
+- Hokkaido: Mariscos y lácteos
