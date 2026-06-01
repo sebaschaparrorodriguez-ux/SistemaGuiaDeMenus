@@ -1,1 +1,4 @@
 # Menú Cocina Francesa
+
+## Descripción
+La cocina francesa es elegante, sofisticada y considerada una de las mejores del mundo. Se basa en técnicas refinadas y productos de alta calidad.
