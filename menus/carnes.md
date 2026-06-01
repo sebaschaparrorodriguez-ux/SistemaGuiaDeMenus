@@ -17,3 +17,9 @@ La cocina de carnes celebra los mejores cortes y técnicas de cocción para resa
 ## Consejos
 - Dejar reposar la carne después de cocinar.
 - Usar termómetro para punto exacto.
+
+## Ingredientes Clave
+- Carne de res premium
+- Sal gruesa
+- Hierbas frescas
+- Salsa chimichurri
