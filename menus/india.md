@@ -13,3 +13,7 @@ La cocina india es rica en especias, colores intensos y aromas profundos. Es una
 - Lassi (mango o salado)
 - Chai Masala
 - Agua de Coco
+
+## Consejos
+- Tostar las especias antes de usarlas para liberar aroma.
+- Equilibrar el picante con yogurt o crema.
