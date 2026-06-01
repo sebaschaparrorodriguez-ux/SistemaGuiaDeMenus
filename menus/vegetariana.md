@@ -8,3 +8,8 @@ La cocina vegetariana se enfoca en ingredientes vegetales, ofreciendo opciones s
 - **Curry de garbanzos**
 - **Lasagna de vegetales**
 - **Buddha Bowl**
+
+## Bebidas Recomendadas
+- Infusiones de hierbas
+- Jugos verdes
+- Agua con limón y pepino
