@@ -23,3 +23,8 @@ La cocina de carnes celebra los mejores cortes y técnicas de cocción para resa
 - Sal gruesa
 - Hierbas frescas
 - Salsa chimichurri
+
+## Variaciones Regionales
+- Argentina: Asado
+- Colombia: Bandeja Paisa
+- USA: BBQ Texas style
