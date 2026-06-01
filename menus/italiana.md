@@ -7,3 +7,8 @@ La cocina italiana es famosa por sus sabores frescos y auténticos, basada en in
 - **Pizza Margherita**: Masa fina, salsa de tomate, mozzarella fresca y albahaca.
 - **Pasta Carbonara**: Espaguetis con huevo, queso pecorino, panceta y pimienta.
 - **Lasagna Bolognese**: Capas de pasta con carne y salsa bechamel.
+
+## Bebidas Recomendadas
+- Vino tinto Chianti o Brunello di Montalcino
+- Espresso después de la comida
+- Limoncello como digestivo
