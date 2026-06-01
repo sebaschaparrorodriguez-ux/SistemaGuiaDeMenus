@@ -14,3 +14,7 @@ La cocina francesa es elegante, sofisticada y considerada una de las mejores del
 - Champagne
 - Café au Lait
 - Pastís
+
+## Consejos
+- Respetar las técnicas clásicas de cocción.
+- Usar mantequilla de calidad.
