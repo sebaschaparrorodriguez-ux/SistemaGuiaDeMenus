@@ -24,3 +24,8 @@ La cocina mexicana es vibrante, picante y llena de historia. Declarada Patrimoni
 - Chile (más de 150 variedades)
 - Cilantro
 - Tomate y aguacate
+
+## Variaciones Regionales
+- Yucatán: Cochinita Pibil
+- Oaxaca: Tlayudas y Mole
+- Norte: Carne asada
