@@ -17,3 +17,9 @@ La cocina mediterránea es fresca, saludable y llena de sabores del mar y la tie
 ## Consejos
 - Usar abundante aceite de oliva virgen extra.
 - Consumir muchos vegetales y pescado.
+
+## Ingredientes Clave
+- Aceite de Oliva
+- Tomate, Pepino y Aceitunas
+- Pescado y Mariscos
+- Hierbas frescas (orégano, tomillo)
