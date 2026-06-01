@@ -2,3 +2,9 @@
 
 ## Descripción
 La cocina japonesa se caracteriza por su equilibrio, frescura extrema y presentación artística. Resalta los sabores naturales de los ingredientes.
+
+## Platos Principales
+- **Sushi y Sashimi**
+- **Ramen**
+- **Tempura**
+- **Yakitori**
