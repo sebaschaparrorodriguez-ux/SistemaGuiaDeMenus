@@ -14,3 +14,7 @@ La cocina mexicana es vibrante, picante y llena de historia. Declarada Patrimoni
 - Agua de Jamaica
 - Margarita
 - Mezcal
+
+## Consejos
+- Usar tortilla recién hecha.
+- Equilibrar picante con limón y cilantro.
