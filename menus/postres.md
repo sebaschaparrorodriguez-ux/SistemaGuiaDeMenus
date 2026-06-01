@@ -8,3 +8,8 @@ Los postres representan el arte dulce de la gastronomía, combinando sabores, te
 - **Cheesecake**
 - **Crème Brûlée**
 - **Tres Leches**
+
+## Bebidas Recomendadas
+- Vino dulce (Oporto)
+- Café
+- Chocolate caliente
