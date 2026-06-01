@@ -23,3 +23,8 @@ La cocina china es una de las más antiguas y variadas del mundo, famosa por su 
 - Aceite de Sésamo
 - Jengibre y Ajo
 - Almidón de Maíz
+
+## Variaciones Regionales
+- Sichuan: Picante y entumecedor
+- Cantonesa: Suave y al vapor
+- Pekín: Asados y pato
