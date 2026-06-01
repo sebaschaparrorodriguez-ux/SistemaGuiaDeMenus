@@ -8,3 +8,8 @@ La cocina mediterránea es fresca, saludable y llena de sabores del mar y la tie
 - **Ensalada Griega**
 - **Hummus**
 - **Pescado a la Plancha**
+
+## Bebidas Recomendadas
+- Vino blanco o rosado
+- Agua con limón y menta
+- Infusión de Hierbas
