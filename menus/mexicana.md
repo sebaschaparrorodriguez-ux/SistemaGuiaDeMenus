@@ -8,3 +8,9 @@ La cocina mexicana es vibrante, picante y llena de historia. Declarada Patrimoni
 - **Mole Poblano**
 - **Enchiladas**
 - **Guacamole**
+
+## Bebidas Recomendadas
+- Horchata
+- Agua de Jamaica
+- Margarita
+- Mezcal
