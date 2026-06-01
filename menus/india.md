@@ -23,3 +23,8 @@ La cocina india es rica en especias, colores intensos y aromas profundos. Es una
 - Cúrcuma, Cardamomo y Comino
 - Jengibre y Ajo
 - Leche y Yogurt
+
+## Variaciones Regionales
+- Norte: Platos cremosos y pan naan
+- Sur: Arroz, coco y mariscos
+- Este: Dulces y pescado
