@@ -8,3 +8,8 @@ La cocina japonesa se caracteriza por su equilibrio, frescura extrema y presenta
 - **Ramen**
 - **Tempura**
 - **Yakitori**
+
+## Bebidas Recomendadas
+- Té Verde (Sencha y Matcha)
+- Sake
+- Cerveza Asahi o Sapporo
