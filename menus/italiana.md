@@ -23,3 +23,8 @@ La cocina italiana es famosa por sus sabores frescos y auténticos, basada en in
 - Tomate San Marzano
 - Queso Parmigiano-Reggiano
 - Albahaca fresca
+
+## Variaciones Regionales
+- Norte: Risottos y mantequilla
+- Centro: Pastas y tomate
+- Sur: Pizzas y mariscos
