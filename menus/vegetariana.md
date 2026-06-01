@@ -17,3 +17,9 @@ La cocina vegetariana se enfoca en ingredientes vegetales, ofreciendo opciones s
 ## Consejos
 - Combinar cereales y legumbres para proteína completa.
 - Usar muchas especias y hierbas.
+
+## Ingredientes Clave
+- Legumbres (lentejas, garbanzos)
+- Quinoa
+- Tofu y tempeh
+- Vegetales de hoja verde
