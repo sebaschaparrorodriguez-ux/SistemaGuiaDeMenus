@@ -8,3 +8,8 @@ La cocina argentina es famosa mundialmente por su excelente carne de res y su in
 - **Milanesa Napolitana**
 - **Empanadas**
 - **Locro**
+
+## Bebidas Recomendadas
+- Vino Malbec
+- Fernet con Coca
+- Mate
