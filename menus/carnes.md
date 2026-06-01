@@ -13,3 +13,7 @@ La cocina de carnes celebra los mejores cortes y técnicas de cocción para resa
 - Vino tinto Malbec
 - Cerveza negra
 - Whisky
+
+## Consejos
+- Dejar reposar la carne después de cocinar.
+- Usar termómetro para punto exacto.
