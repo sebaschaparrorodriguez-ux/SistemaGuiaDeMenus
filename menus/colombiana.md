@@ -14,3 +14,7 @@ La cocina colombiana es diversa y abundante, reflejando la riqueza cultural y ge
 - Jugo de Lulo
 - Chicha
 - Café Colombiano
+
+## Consejos
+- Usar ingredientes frescos y locales.
+- Cocinar con paciencia a fuego lento.
