@@ -24,3 +24,8 @@ La cocina francesa es elegante, sofisticada y considerada una de las mejores del
 - Vino para cocinar
 - Quesos franceses
 - Hierbas Provenza
+
+## Variaciones Regionales
+- París: Alta cocina
+- Provenza: Hierbas y aceite de oliva
+- Normandía: Crema y manzana
