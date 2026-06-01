@@ -2,3 +2,9 @@
 
 ## Descripción
 La cocina mexicana es vibrante, picante y llena de historia. Declarada Patrimonio Inmaterial de la Humanidad por la UNESCO.
+
+## Platos Principales
+- **Tacos al Pastor**
+- **Mole Poblano**
+- **Enchiladas**
+- **Guacamole**
