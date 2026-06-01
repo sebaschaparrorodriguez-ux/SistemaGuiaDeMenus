@@ -17,3 +17,9 @@ La cocina japonesa se caracteriza por su equilibrio, frescura extrema y presenta
 ## Consejos
 - Usar ingredientes extremadamente frescos.
 - Cuidar mucho la presentación del plato.
+
+## Ingredientes Clave
+- Arroz Japonés (Koshihikari)
+- Pescado fresco
+- Alga Nori
+- Salsa de Soja y Wasabi
