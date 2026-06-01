@@ -13,3 +13,7 @@ La cocina china es una de las más antiguas y variadas del mundo, famosa por su 
 - Té de Jazmín
 - Cerveza Tsingtao
 - Vino de Arroz Shaoxing
+
+## Consejos
+- Preparar todos los ingredientes antes de empezar a cocinar.
+- Usar fuego alto para saltear.
