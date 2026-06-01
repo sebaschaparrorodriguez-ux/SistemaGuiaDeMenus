@@ -17,3 +17,9 @@ La cocina china es una de las más antiguas y variadas del mundo, famosa por su 
 ## Consejos
 - Preparar todos los ingredientes antes de empezar a cocinar.
 - Usar fuego alto para saltear.
+
+## Ingredientes Clave
+- Salsa de Soja
+- Aceite de Sésamo
+- Jengibre y Ajo
+- Almidón de Maíz
