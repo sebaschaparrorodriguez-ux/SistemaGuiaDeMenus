@@ -17,3 +17,9 @@ Los postres representan el arte dulce de la gastronomía, combinando sabores, te
 ## Consejos
 - Respetar las medidas exactas.
 - Servir a temperatura adecuada.
+
+## Ingredientes Clave
+- Chocolate de buena calidad
+- Huevos frescos
+- Azúcar y vainilla
+- Frutas frescas
