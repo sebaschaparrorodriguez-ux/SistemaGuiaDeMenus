@@ -17,3 +17,9 @@ La cocina argentina es famosa mundialmente por su excelente carne de res y su in
 ## Consejos
 - La carne no se sala antes de asar.
 - Usar chimichurri y salsa criolla.
+
+## Ingredientes Clave
+- Carne de res Angus
+- Vino Malbec
+- Chimichurri
+- Dulce de Leche
