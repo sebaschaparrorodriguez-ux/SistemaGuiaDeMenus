@@ -13,3 +13,7 @@ La cocina japonesa se caracteriza por su equilibrio, frescura extrema y presenta
 - Té Verde (Sencha y Matcha)
 - Sake
 - Cerveza Asahi o Sapporo
+
+## Consejos
+- Usar ingredientes extremadamente frescos.
+- Cuidar mucho la presentación del plato.
