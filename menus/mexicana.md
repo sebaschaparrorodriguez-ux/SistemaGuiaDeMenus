@@ -18,3 +18,9 @@ La cocina mexicana es vibrante, picante y llena de historia. Declarada Patrimoni
 ## Consejos
 - Usar tortilla recién hecha.
 - Equilibrar picante con limón y cilantro.
+
+## Ingredientes Clave
+- Maíz
+- Chile (más de 150 variedades)
+- Cilantro
+- Tomate y aguacate
