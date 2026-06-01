@@ -13,3 +13,7 @@ Los postres representan el arte dulce de la gastronomía, combinando sabores, te
 - Vino dulce (Oporto)
 - Café
 - Chocolate caliente
+
+## Consejos
+- Respetar las medidas exactas.
+- Servir a temperatura adecuada.
