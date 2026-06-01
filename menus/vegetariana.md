@@ -2,3 +2,9 @@
 
 ## Descripción
 La cocina vegetariana se enfoca en ingredientes vegetales, ofreciendo opciones saludables, sostenibles y llenas de sabor.
+
+## Platos Principales
+- **Falafel con hummus**
+- **Curry de garbanzos**
+- **Lasagna de vegetales**
+- **Buddha Bowl**
