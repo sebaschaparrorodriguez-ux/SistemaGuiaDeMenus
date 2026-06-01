@@ -23,3 +23,8 @@ Los postres representan el arte dulce de la gastronomía, combinando sabores, te
 - Huevos frescos
 - Azúcar y vainilla
 - Frutas frescas
+
+## Variaciones Regionales
+- Francia: Pastelería fina
+- Italia: Tiramisú y Cannoli
+- Colombia: Postres con arequipe
