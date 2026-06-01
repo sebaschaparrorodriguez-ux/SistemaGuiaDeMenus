@@ -8,3 +8,8 @@ La cocina china es una de las más antiguas y variadas del mundo, famosa por su 
 - **Pato Pekín**
 - **Kung Pao Chicken**
 - **Mapo Tofu**
+
+## Bebidas Recomendadas
+- Té de Jazmín
+- Cerveza Tsingtao
+- Vino de Arroz Shaoxing
