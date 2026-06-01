@@ -13,3 +13,7 @@ La cocina argentina es famosa mundialmente por su excelente carne de res y su in
 - Vino Malbec
 - Fernet con Coca
 - Mate
+
+## Consejos
+- La carne no se sala antes de asar.
+- Usar chimichurri y salsa criolla.
