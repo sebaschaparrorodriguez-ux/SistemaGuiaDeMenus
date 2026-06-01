@@ -13,3 +13,7 @@ La cocina vegetariana se enfoca en ingredientes vegetales, ofreciendo opciones s
 - Infusiones de hierbas
 - Jugos verdes
 - Agua con limón y pepino
+
+## Consejos
+- Combinar cereales y legumbres para proteína completa.
+- Usar muchas especias y hierbas.
