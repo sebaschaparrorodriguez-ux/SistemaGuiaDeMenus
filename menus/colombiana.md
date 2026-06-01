@@ -18,3 +18,9 @@ La cocina colombiana es diversa y abundante, reflejando la riqueza cultural y ge
 ## Consejos
 - Usar ingredientes frescos y locales.
 - Cocinar con paciencia a fuego lento.
+
+## Ingredientes Clave
+- Maíz
+- Plátano
+- Yuca
+- Arroz y frijoles
