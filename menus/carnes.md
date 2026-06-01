@@ -8,3 +8,8 @@ La cocina de carnes celebra los mejores cortes y técnicas de cocción para resa
 - **Rib Eye a la Parrilla**
 - **Churrasco con chimichurri**
 - **Costillas BBQ**
+
+## Bebidas Recomendadas
+- Vino tinto Malbec
+- Cerveza negra
+- Whisky
