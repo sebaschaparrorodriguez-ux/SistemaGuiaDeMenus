@@ -8,3 +8,9 @@ La cocina francesa es elegante, sofisticada y considerada una de las mejores del
 - **Boeuf Bourguignon**
 - **Ratatouille**
 - **Sopa de Cebolla Gratinada**
+
+## Bebidas Recomendadas
+- Vino tinto Bordeaux
+- Champagne
+- Café au Lait
+- Pastís
