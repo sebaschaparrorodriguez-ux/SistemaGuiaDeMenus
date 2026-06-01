@@ -23,3 +23,8 @@ La cocina mediterránea es fresca, saludable y llena de sabores del mar y la tie
 - Tomate, Pepino y Aceitunas
 - Pescado y Mariscos
 - Hierbas frescas (orégano, tomillo)
+
+## Variaciones Regionales
+- España: Paella y tapas
+- Grecia: Ensaladas y queso feta
+- Italia: Pasta y pizza ligera
